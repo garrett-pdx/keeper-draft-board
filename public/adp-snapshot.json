@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T21:14:05.434Z",
+  "fetchedAt": "2026-12-01T03:43:54.746Z",
   "attribution": "Average Draft Position data provided by Fantasy Football Calculator (https://fantasyfootballcalculator.com)",
   "entries": [
     {
@@ -4009,7 +4009,7 @@
         {
           "name": "Jauan Jennings",
           "position": "WR",
-          "team": "MIN",
+          "team": "FA",
           "adp": 161.5,
           "high": 150,
           "low": 175
@@ -4065,7 +4065,7 @@
         {
           "name": "Daniel Jones",
           "position": "QB",
-          "team": "FA",
+          "team": "ATL",
           "adp": 171,
           "high": 150,
           "low": 180
@@ -4659,7 +4659,7 @@
         {
           "name": "Daniel Jones",
           "position": "QB",
-          "team": "FA",
+          "team": "ATL",
           "adp": 67.9,
           "high": 42,
           "low": 88
