@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T21:26:42.467Z",
+  "fetchedAt": "2026-12-05T21:14:34.803Z",
   "attribution": "Average Draft Position data from real, non-mock redraft leagues hosted by MyFantasyLeague (https://www.myfantasyleague.com)",
   "entries": [
     {
@@ -7,7 +7,7 @@
       "meta": {
         "totalDrafts": 1725,
         "startDate": null,
-        "endDate": "2026-12-04T19:55:02.000Z",
+        "endDate": "2026-12-05T19:49:00.000Z",
         "excludedPositions": [
           "QB"
         ]
@@ -1680,7 +1680,7 @@
         {
           "name": "Jauan Jennings",
           "position": "WR",
-          "team": "MIN",
+          "team": null,
           "adp": 186.54,
           "high": 22,
           "low": 464
