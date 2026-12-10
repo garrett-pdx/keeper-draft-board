@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T23:59:34.691Z",
+  "fetchedAt": "2026-12-10T04:00:48.521Z",
   "attribution": "Average Draft Position data from real, non-mock redraft leagues hosted by MyFantasyLeague (https://www.myfantasyleague.com)",
   "entries": [
     {
@@ -7,7 +7,7 @@
       "meta": {
         "totalDrafts": 1725,
         "startDate": null,
-        "endDate": "2026-12-08T23:14:30.000Z",
+        "endDate": "2026-12-10T03:32:43.000Z",
         "excludedPositions": [
           "QB"
         ]
@@ -688,7 +688,7 @@
         {
           "name": "J.K. Dobbins",
           "position": "RB",
-          "team": null,
+          "team": "JAX",
           "adp": 99.86,
           "high": 10,
           "low": 390
