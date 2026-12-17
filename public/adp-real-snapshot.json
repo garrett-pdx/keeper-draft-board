@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T21:38:00.451Z",
+  "fetchedAt": "2026-12-17T18:17:51.328Z",
   "attribution": "Average Draft Position data from real, non-mock redraft leagues hosted by MyFantasyLeague (https://www.myfantasyleague.com)",
   "entries": [
     {
@@ -7,7 +7,7 @@
       "meta": {
         "totalDrafts": 1724,
         "startDate": null,
-        "endDate": "2026-12-16T21:38:00.000Z",
+        "endDate": "2026-12-17T18:07:39.000Z",
         "excludedPositions": [
           "QB"
         ]
@@ -2080,7 +2080,7 @@
         {
           "name": "Jaydon Blue",
           "position": "RB",
-          "team": "PHI",
+          "team": "NO",
           "adp": 219.91,
           "high": 51,
           "low": 553
