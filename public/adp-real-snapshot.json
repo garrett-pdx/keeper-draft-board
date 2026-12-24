@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T19:31:32.244Z",
+  "fetchedAt": "2026-12-24T19:28:50.182Z",
   "attribution": "Average Draft Position data from real, non-mock redraft leagues hosted by MyFantasyLeague (https://www.myfantasyleague.com)",
   "entries": [
     {
@@ -7,7 +7,7 @@
       "meta": {
         "totalDrafts": 1724,
         "startDate": null,
-        "endDate": "2026-12-23T19:06:51.000Z",
+        "endDate": "2026-12-24T19:01:50.000Z",
         "excludedPositions": [
           "QB"
         ]
